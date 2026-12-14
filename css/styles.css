@@ -189,7 +189,12 @@
         align-items: flex-start;
       }
 
-      .logo-text h1 {
+      .logo-text .logo-title {
+        display: block;
+      }
+
+      .logo-text h1,
+      .logo-text .logo-title {
         font-size: 1.5rem;
         font-weight: 800;
         color: #1a1a1a;
@@ -375,6 +380,7 @@
         text-align: left;
       }
 
+      .hero h1,
       .hero h2 {
         font-size: 3rem;
         color: #1a1a1a;
@@ -386,6 +392,7 @@
         z-index: 2;
       }
 
+      .hero h1 .highlight,
       .hero h2 .highlight {
         background: linear-gradient(135deg, #f57c00 0%, #ff9800 100%);
         -webkit-background-clip: text;
@@ -1717,7 +1724,8 @@
           height: 36px;
         }
 
-        .logo-text h1 {
+        .logo-text h1,
+        .logo-text .logo-title {
           font-size: 1.2rem;
         }
 
@@ -1772,6 +1780,7 @@
           text-align: center;
         }
 
+        .hero h1,
         .hero h2 {
           font-size: 2rem;
         }

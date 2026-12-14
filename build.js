@@ -32,25 +32,75 @@ const sections = {
 
 const metaBlock = `    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Flisto - Your Food Memory Companion</title>
+    <title>Flisto – Restaurant Bill Scanner &amp; Food Diary App | India</title>
     <meta
       name="description"
-      content="Flisto is your food memory journal: scan Indian restaurant bills with AI, rate dishes, organize collections, explore analytics, and share picks with friends."
+      content="Flisto is a food diary app for India: scan restaurant bills with AI, rate the dishes you loved, track dining spend in ₹, organise places into collections and share picks with friends. Free on iPhone and Android."
     />
+    <link rel="canonical" href="https://www.flisto.in/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#f57c00" />
+    <meta name="apple-itunes-app" content="app-id=6758983499" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.flisto.in/" />
-    <meta property="og:title" content="Flisto - Your Food Memory Companion" />
+    <meta property="og:title" content="Flisto – Restaurant Bill Scanner &amp; Food Diary App" />
     <meta
       property="og:description"
-      content="Capture dining experiences, organize collections, understand your habits with analytics, and share restaurants with friends."
+      content="Scan restaurant bills, remember the dishes you loved, track spend in ₹ and share your favourite places with friends."
     />
+    <meta property="og:image" content="https://www.flisto.in/images/og/flisto-og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Flisto app icon" />
     <meta property="og:site_name" content="Flisto" />
+    <meta property="og:locale" content="en_IN" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Flisto - Your Food Memory Companion" />
+    <meta name="twitter:title" content="Flisto – Restaurant Bill Scanner &amp; Food Diary App" />
     <meta
       name="twitter:description"
       content="Scan bills, remember dishes, track spend in ₹, and share your favorite spots."
-    />`;
+    />
+    <meta name="twitter:image" content="https://www.flisto.in/images/og/flisto-og.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "MobileApplication",
+            "name": "Flisto",
+            "url": "https://www.flisto.in/",
+            "description": "Food diary app for India: scan restaurant bills with AI, rate dishes, track dining spend and share places with friends.",
+            "applicationCategory": "LifestyleApplication",
+            "operatingSystem": "iOS, Android",
+            "image": "https://www.flisto.in/icons/app_icon.png",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+            "installUrl": [
+              "https://apps.apple.com/in/app/flisto/id6758983499",
+              "https://play.google.com/store/apps/details?id=com.foodmemory.app"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "name": "Flisto",
+            "url": "https://www.flisto.in/",
+            "logo": "https://www.flisto.in/icons/app_icon.png",
+            "email": "flistoapp@gmail.com",
+            "sameAs": [
+              "https://apps.apple.com/in/app/flisto/id6758983499",
+              "https://play.google.com/store/apps/details?id=com.foodmemory.app"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Flisto",
+            "url": "https://www.flisto.in/"
+          }
+        ]
+      }
+    </script>`;
 
 const html = `<!DOCTYPE html>
 <html lang="en">
