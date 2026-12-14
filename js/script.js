@@ -1,5 +1,29 @@
 // Wait for sections to load before initializing
 function initializeApp() {
+  // Mobile / tablet menu
+  const siteHeader = document.querySelector("header");
+  const menuToggle = document.querySelector(".menu-toggle");
+  if (siteHeader && menuToggle && !menuToggle.dataset.bound) {
+    menuToggle.dataset.bound = "1";
+    const setMenu = (open) => {
+      siteHeader.classList.toggle("menu-open", open);
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    };
+    menuToggle.addEventListener("click", () =>
+      setMenu(!siteHeader.classList.contains("menu-open"))
+    );
+    document.querySelectorAll(".nav-links a").forEach((a) =>
+      a.addEventListener("click", () => setMenu(false))
+    );
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") setMenu(false);
+    });
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 1100) setMenu(false);
+    });
+  }
+
   // Carousel functionality
   function scrollCarousel(direction) {
     const carousel = document.getElementById("screenshotCarousel");
